@@ -1,0 +1,181 @@
+{
+  "_note": "Kho thẻ 'Góc Pháp Luật Thật'. Nội dung soạn tay, KHÔNG do AI tự viết. Căn cứ: Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) và Bộ luật Dân sự 2015. Mức phạt ghi theo khoản 1 (khung nhẹ nhất). Chủ kênh nên rà soát lại trước khi phát sóng nếu luật có sửa đổi mới.",
+  "cards": [
+    {
+      "key": "co_so_trach_nhiem",
+      "keywords": [],
+      "title": "Không phải chuyện gì cũng là tội",
+      "law": "Điều 2 BLHS 2015",
+      "text": "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự. Seen không rep chỉ là… tội với trái tim thôi!"
+    },
+    {
+      "key": "no_tien",
+      "keywords": [
+        "no",
+        "vay",
+        "muon tien",
+        "chua tra",
+        "quyt",
+        "xu",
+        "k",
+        "tien"
+      ],
+      "title": "Nợ không trả có bị đi tù?",
+      "law": "Điều 466 BLDS 2015 · Điều 175 BLHS",
+      "text": "Vay nợ chậm trả thường là tranh chấp DÂN SỰ. Chỉ thành tội Lạm dụng tín nhiệm chiếm đoạt tài sản khi có gian dối, bỏ trốn hoặc dùng tiền vào việc bất hợp pháp, với tài sản từ 4 triệu đồng."
+    },
+    {
+      "key": "lua_dao",
+      "keywords": [
+        "lua",
+        "lua dao",
+        "scam",
+        "gat",
+        "dao keo",
+        "lua tinh"
+      ],
+      "title": "Lừa đảo chiếm đoạt tài sản",
+      "law": "Điều 174 BLHS",
+      "text": "Dùng thủ đoạn gian dối chiếm đoạt tài sản từ 2 triệu đồng trở lên có thể bị phạt tù. Khung cao nhất lên đến 20 năm hoặc tù chung thân."
+    },
+    {
+      "key": "trom_cap",
+      "keywords": [
+        "trom",
+        "an trom",
+        "lay trom",
+        "chom",
+        "an vung",
+        "cuom"
+      ],
+      "title": "Trộm cắp tài sản",
+      "law": "Điều 173 BLHS",
+      "text": "Lén lút lấy tài sản của người khác trị giá từ 2 triệu đồng: phạt cải tạo không giam giữ đến 3 năm hoặc tù từ 6 tháng đến 3 năm."
+    },
+    {
+      "key": "lam_nhuc",
+      "keywords": [
+        "chui",
+        "xuc pham",
+        "lam nhuc",
+        "body shaming",
+        "che",
+        "toxic",
+        "cha dap"
+      ],
+      "title": "Đùa vui, đừng làm nhục",
+      "law": "Điều 155 BLHS",
+      "text": "Xúc phạm nghiêm trọng nhân phẩm, danh dự người khác có thể bị phạt tiền 10–30 triệu đồng hoặc cải tạo không giam giữ đến 3 năm."
+    },
+    {
+      "key": "vu_khong",
+      "keywords": [
+        "bia dat",
+        "vu khong",
+        "do oan",
+        "tung tin",
+        "noi xau",
+        "phot"
+      ],
+      "title": "Bịa chuyện là vu khống",
+      "law": "Điều 156 BLHS",
+      "text": "Bịa đặt, loan truyền điều biết rõ là sai sự thật nhằm xúc phạm người khác có thể bị phạt tiền 10–50 triệu đồng hoặc phạt tù đến 1 năm."
+    },
+    {
+      "key": "hinh_anh",
+      "keywords": [
+        "anh",
+        "dang anh",
+        "chup",
+        "hinh",
+        "video",
+        "quay len"
+      ],
+      "title": "Hình ảnh là quyền của mỗi người",
+      "law": "Điều 32 BLDS 2015",
+      "text": "Việc sử dụng hình ảnh của một cá nhân phải được người đó đồng ý. Tag bạn vào trại thì vui thôi, đăng ảnh bạn thì phải xin phép nhé!"
+    },
+    {
+      "key": "bi_mat_thu_tin",
+      "keywords": [
+        "doc tin nhan",
+        "xem dien thoai",
+        "check dien thoai",
+        "doc trom",
+        "xem trom",
+        "hack nick"
+      ],
+      "title": "Đọc trộm tin nhắn là phạm luật",
+      "law": "Điều 159 BLHS",
+      "text": "Nghe, ghi âm, đọc trộm tin nhắn hay chiếm đoạt thư tín của người khác là xâm phạm bí mật thư tín, có thể bị xử lý hình sự (khoản 1: đến 3 năm cải tạo không giam giữ)."
+    },
+    {
+      "key": "danh_bac",
+      "keywords": [
+        "co bac",
+        "danh bai",
+        "ca cuoc",
+        "bai bac",
+        "lo de",
+        "danh de"
+      ],
+      "title": "Chơi cho vui, đừng cờ bạc",
+      "law": "Điều 321 BLHS",
+      "text": "Đánh bạc trái phép được thua bằng tiền hoặc hiện vật trị giá từ 5 triệu đồng có thể bị phạt tiền 20–100 triệu đồng hoặc phạt tù đến 3 năm."
+    },
+    {
+      "key": "thong_tin_mang",
+      "keywords": [
+        "boc phot",
+        "lo info",
+        "tung info",
+        "dang thong tin",
+        "info",
+        "so dien thoai"
+      ],
+      "title": "Đừng tung info của người khác",
+      "law": "Điều 288 BLHS",
+      "text": "Công khai thông tin riêng của người khác lên mạng khi chưa được phép, nếu thu lợi bất chính từ 50 triệu đồng, gây thiệt hại từ 100 triệu đồng hoặc gây dư luận xấu làm giảm uy tín của họ, có thể bị truy cứu trách nhiệm hình sự."
+    },
+    {
+      "key": "giao_thong",
+      "keywords": [
+        "vuot den",
+        "dua xe",
+        "phong xe",
+        "boc dau",
+        "khong doi mu",
+        "say xin"
+      ],
+      "title": "Đường phố không phải trường đua",
+      "law": "Điều 260 BLHS",
+      "text": "Vi phạm quy định giao thông đường bộ gây thiệt hại nghiêm trọng cho người khác có thể bị phạt tù. Đã uống rượu bia thì không lái xe."
+    },
+    {
+      "key": "co_y_gay_thuong_tich",
+      "keywords": [
+        "danh nhau",
+        "dam",
+        "ua",
+        "dap",
+        "danh"
+      ],
+      "title": "Nóng giận mất khôn",
+      "law": "Điều 134 BLHS",
+      "text": "Cố ý gây thương tích cho người khác (từ 11% hoặc thuộc các trường hợp luật định) có thể bị phạt tù. Có gì nói chuyện, đừng động tay chân!"
+    },
+    {
+      "key": "tuoi_trach_nhiem",
+      "keywords": [
+        "hoc sinh",
+        "tre con",
+        "con nit",
+        "tuoi",
+        "nho"
+      ],
+      "title": "Bao nhiêu tuổi phải chịu trách nhiệm hình sự?",
+      "law": "Điều 12 BLHS",
+      "text": "Từ đủ 16 tuổi chịu trách nhiệm hình sự về mọi tội (trừ trường hợp luật quy định khác). Từ đủ 14 đến dưới 16 tuổi chịu trách nhiệm về một số tội rất nghiêm trọng, đặc biệt nghiêm trọng."
+    }
+  ]
+}
